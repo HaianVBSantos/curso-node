@@ -3,7 +3,7 @@ require('./sub.js')
 console.log('--------------------');
 console.log('Nome do arquivo:',__filename)
 console.log('Diretorio:',__dirname)
-console.log('Parâmetros de execução:',process.CWD)
+console.log('Parâmetros de execução:',process.cwd())
 console.log('Parâmetros de execução:',process.env.USERNAME)
 console.log('Parâmetros de execução:',process.env.LANG)
 console.log('Parâmetros de execução:',process.env.COMPUTERNAME)

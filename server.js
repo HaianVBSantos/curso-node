@@ -4,7 +4,7 @@ const port = 3000
 
 const server = http.createServer((req, res) => {
     res.statusCode = 200;
-    res.setHeader('Contente-Type','text/plain');
+    res.setHeader('Content-Type','text/plain');
     res.end('ola mundo \n teste ')
 
 })
