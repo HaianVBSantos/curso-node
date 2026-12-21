@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Dev-Haian/curso-node.git"
+    "url": "git+https://github.com/HaianVBSantos/curso-node.git"
   },
   "keywords": [
     "nodejs",
@@ -31,8 +31,8 @@
   "author": "Hain Vilas Boas",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Dev-Haian/curso-node/issues"
+    "url": "https://github.com/HaianVBSantos/curso-node/issues"
   },
-  "homepage": "https://github.com/Dev-Haian/curso-node#readme",
+  "homepage": "https://github.com/HaianVBSantos/curso-node#readme",
   "description": ""
 }
